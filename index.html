@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nam Low's research in ionospheric physics, Slepian information theory and computing technology.">
+<title>Nam Low | Research & Technology</title>
+
+<style>
+:root {
+  --navy: #142b45;
+  --blue: #285b83;
+  --light: #edf3f8;
+  --text: #243447;
+  --muted: #637487;
+  --white: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--light);
+  color: var(--text);
+  line-height: 1.65;
+}
+
+header {
+  background: var(--navy);
+  color: white;
+  padding: 55px 22px 48px;
+  text-align: center;
+}
+
+header .eyebrow {
+  color: #9dc7e9;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+header h1 {
+  font-size: clamp(30px, 6vw, 48px);
+  margin: 12px 0 2px;
+}
+
+header h2 {
+  color: #bdd8ee;
+  font-weight: normal;
+  font-size: 21px;
+  margin: 0;
+}
+
+header p {
+  max-width: 680px;
+  margin: 20px auto 0;
+  color: #e0eaf3;
+}
+
+nav {
+  background: #ffffff;
+  text-align: center;
+  padding: 14px 10px;
+  box-shadow: 0 2px 7px #00000012;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav a {
+  display: inline-block;
+  color: var(--navy);
+  text-decoration: none;
+  margin: 5px 12px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+nav a:hover { color: #2680bd; }
+
+main {
+  max-width: 1050px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin: 15px 0 28px;
+}
+
+.section-title h2 {
+  color: var(--navy);
+  font-size: 27px;
+  margin-bottom: 5px;
+}
+
+.section-title p {
+  color: var(--muted);
+  margin-top: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 3px 12px #142b4510;
+  border-top: 4px solid #447da7;
+  transition: transform .2s;
+}
+
+.card:hover { transform: translateY(-4px); }
+
+.card .number {
+  color: #5485aa;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.card h3 {
+  color: var(--navy);
+  font-size: 20px;
+  margin: 8px 0;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.card a {
+  color: #24618e;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.card a:hover { text-decoration: underline; }
+
+.about {
+  background: white;
+  padding: 30px;
+  margin-top: 38px;
+  border-radius: 12px;
+}
+
+.about h2 { color: var(--navy); }
+
+footer {
+  text-align: center;
+  background: var(--navy);
+  color: #d7e4ef;
+  padding: 27px 15px;
+  font-size: 13px;
+}
+
+@media(max-width: 600px) {
+  header { padding: 38px 18px; }
+  nav a { margin: 4px 7px; font-size: 12px; }
+  main { padding: 20px 14px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="eyebrow">PERSONAL RESEARCH PORTAL</div>
+  <h1>Research &amp; Technology</h1>
+  <h2>Nam Low</h2>
+  <p>
+    Exploring the connections between atmospheric physics,
+    mathematical information theory, and the evolution
+    of computing technology.
+  </p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#ionosphere">Ionosphere</a>
+  <a href="#slepian">Slepian</a>
+  <a href="#computing">Computing</a>
+  <a href="#science">Scientific Computing</a>
+</nav>
+
+<main id="home">
+
+  <div class="section-title">
+    <h2>Research &amp; Exploration</h2>
+    <p>Scientific investigations and technology perspectives</p>
+  </div>
+
+  <div class="grid">
+
+    <section class="card" id="ionosphere">
+      <div class="number">01 / ATMOSPHERIC PHYSICS</div>
+      <h3>Ionospheric Research</h3>
+      <p>
+        Electron-density modelling, Total Electron Content,
+        thermospheric composition, seasonal variations,
+        atmospheric tides and auroral heating.
+      </p>
+      <a href="ionosphere/">Explore research &rarr;</a>
+    </section>
+
+    <section class="card" id="slepian">
+      <div class="number">02 / MATHEMATICAL THEORY</div>
+      <h3>Slepian &amp; Information Theory</h3>
+      <p>
+        Prolate spheroidal wave functions, eigenvalue
+        distributions, eigenvalue spacings, time-bandwidth
+        concentration and independent degrees of freedom.
+      </p>
+      <a href="slepian/">Explore research &rarr;</a>
+    </section>
+
+    <section class="card" id="computing">
+      <div class="number">03 / TECHNOLOGY HISTORY</div>
+      <h3>Evolution of Computing</h3>
+      <p>
+        From the light bulb and vacuum tube to the
+        junction transistor, integrated circuit,
+        microprocessor and artificial intelligence.
+      </p>
+      <a href="computing/">Explore history &rarr;</a>
+    </section>
+
+    <section class="card" id="science">
+      <div class="number">04 / COMPUTATIONAL SCIENCE</div>
+      <h3>Scientific Computing</h3>
+      <p>
+        Numerical calculations, Python applications,
+        mathematical modelling, interactive plots
+        and computational experiments.
+      </p>
+      <a href="science/">Explore applications &rarr;</a>
+    </section>
+
+    <section class="card">
+      <div class="number">05 / PERSONAL COLLECTION</div>
+      <h3>Music Collection</h3>
+      <p>My collection of songs and musical materials.</p>
+      <a href="songs30-v2.html">Open Music Collection &rarr;</a>
+    </section>
+
+  </div>
+
+  <section class="about">
+    <h2>About This Website</h2>
+    <p>
+      This website is a personal research and technology
+      portal maintained by Nam Low. It brings together
+      investigations in ionospheric physics, mathematical
+      information theory and computing technology.
+    </p>
+    <p>
+      Hosted on a Raspberry Pi 4B, using Apache Web Server
+      and a private Tailscale network connection.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 Nam Low &middot; Research &amp; Technology
+</footer>
+
+</body>
+</html>
